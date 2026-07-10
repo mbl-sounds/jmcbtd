@@ -1,0 +1,68 @@
+{
+    "seed": 873465837,
+    "experiment_name": "joint_compression_sriracha_C1",
+    "output_root": "results",
+    "type": "measured",
+    "mc_runs": 5,
+    "algorithms": {
+        "jmcbtd": {
+            "D": [
+                3,
+                4,
+                5
+            ],
+            "core_rank": [
+                1,
+                2,
+                4
+            ],
+            "sigma": [
+                0.4,
+                0.5,
+                0.6,
+                0.7
+            ],
+            "affinity_threshold": [
+                0.4
+            ],
+            "n_clusters_max": 6,
+            "iter_outer": 80,
+            "iter_inner": 8
+        },
+        "sbtd": {
+            "D": [
+                3,
+                4,
+                5
+            ],
+            "core_rank": [
+                1,
+                2,
+                4
+            ],
+            "iter_outer": 80,
+            "iter_inner": 8
+        },
+        "glram": {
+            "common_left": [
+                true,
+                false
+            ]
+        }
+    },
+    "parameters": {
+        "c_ratio_range": [
+            0.5,
+            0.95
+        ],
+        "c_ratio_points": 4,
+        "ir_path": [
+            "data/SRIRACHA/SRA1-C1.h5"
+        ],
+        "mic_idx": [
+            0
+        ],
+        "src_idx_ds": 4,
+        "rt60": 0.5
+    }
+}

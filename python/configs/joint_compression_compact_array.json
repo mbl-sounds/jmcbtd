@@ -1,0 +1,84 @@
+{
+    "seed": 873465837,
+    "experiment_name": "joint_compression_compact_array_center",
+    "output_root": "results",
+    "type": "simulated",
+    "mc_runs": 5,
+    "algorithms": {
+        "jmcbtd": {
+            "D": [
+                3,
+                4,
+                5
+            ],
+            "core_rank": [
+                1,
+                2,
+                4
+            ],
+            "sigma": [
+                0.4,
+                0.5,
+                0.6,
+                0.7
+            ],
+            "affinity_threshold": [
+                0.4
+            ],
+            "n_clusters_max": 6,
+            "iter_outer": 80,
+            "iter_inner": 8
+        },
+        "sbtd": {
+            "D": [
+                3,
+                4,
+                5
+            ],
+            "core_rank": [
+                1,
+                2,
+                4
+            ],
+            "iter_outer": 80,
+            "iter_inner": 8
+        },
+        "glram": {
+            "common_left": [
+                true,
+                false
+            ]
+        }
+    },
+    "parameters": {
+        "c_ratio_range": [
+            0.5,
+            0.98
+        ],
+        "c_ratio_points": 4,
+        "room_dim": [
+            8,
+            8,
+            3
+        ],
+        "rt60": 0.36,
+        "source_positions": [
+            [
+                4,
+                4,
+                1.2
+            ],
+            [
+                1,
+                1,
+                1.2
+            ]
+        ],
+        "fs": 48000,
+        "c": 343,
+        "margin": 3.5,
+        "nx": 8,
+        "ny": 8,
+        "z_plane": 1.2
+    }
+}

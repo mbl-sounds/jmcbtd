@@ -1,0 +1,47 @@
+{
+    "seed": 873465837,
+    "experiment_name": "joint_compression_churchir_HO",
+    "output_root": "results",
+    "type": "measured",
+    "mc_runs": 1,
+    "algorithms": {
+        "glram": {
+            "common_left": [
+                true,
+                false
+            ]
+        },
+        "jmcbtd": {
+            "D": [
+                3,
+                4,
+                5
+            ],
+            "core_rank": [
+                1,
+                2
+            ],
+            "sigma": [
+                0.4
+            ],
+            "affinity_threshold": [
+                0.4
+            ],
+            "n_clusters_max": 6,
+            "iter_outer": 80,
+            "iter_inner": 8
+        }
+    },
+    "parameters": {
+        "c_ratio_range": [
+            0.7,
+            0.95
+        ],
+        "c_ratio_points": 4,
+        "ir_path": [
+            "data/ChurchIR/EIG/SC_ML_EIG_1.wav",
+            "data/ChurchIR/EIG/SC_ML_EIG_2.wav"
+        ],
+        "rt60": 7
+    }
+}

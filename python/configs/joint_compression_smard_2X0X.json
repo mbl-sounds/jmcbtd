@@ -1,0 +1,71 @@
+{
+    "seed": 873465837,
+    "experiment_name": "joint_compression_smard_2X0X",
+    "output_root": "results",
+    "type": "measured",
+    "mc_runs": 2,
+    "algorithms": {
+        "jmcbtd": {
+            "D": [
+                3,
+                4,
+                5
+            ],
+            "core_rank": [
+                1,
+                2,
+                4
+            ],
+            "sigma": [
+                0.4,
+                0.5,
+                0.6,
+                0.7
+            ],
+            "affinity_threshold": [
+                0.4
+            ],
+            "n_clusters_max": 6,
+            "iter_outer": 80,
+            "iter_inner": 8
+        },
+        "sbtd": {
+            "D": [
+                3,
+                4,
+                5
+            ],
+            "core_rank": [
+                1,
+                2,
+                4
+            ],
+            "iter_outer": 80,
+            "iter_inner": 8
+        },
+        "glram": {
+            "common_left": [
+                true,
+                false
+            ]
+        }
+    },
+    "parameters": {
+        "c_ratio_range": [
+            0.5,
+            0.95
+        ],
+        "c_ratio_points": 4,
+        "ir_path": [
+            "data/SMARD/2000_estimated_ir/",
+            "data/SMARD/2001_estimated_ir/",
+            "data/SMARD/2002_estimated_ir/",
+            "data/SMARD/2003_estimated_ir/",
+            "data/SMARD/2100_estimated_ir/",
+            "data/SMARD/2101_estimated_ir/",
+            "data/SMARD/2102_estimated_ir/",
+            "data/SMARD/2103_estimated_ir/"
+        ],
+        "rt60": 0.15
+    }
+}
